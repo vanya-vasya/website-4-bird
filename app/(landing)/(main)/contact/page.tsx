@@ -20,7 +20,7 @@ const ContactPage = ({ searchParams }: SearchParams) => (
           Talk to a human.
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-soft">
-          Questions about a plan or your balance? Send a note and we&apos;ll get
+          Questions about a plan or your order? Send a note and we&apos;ll get
           back to you fast.
         </p>
       </Container>

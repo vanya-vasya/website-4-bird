@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "FastBird — Travel data that just works",
-    description: "Instant eSIM data plans by destination. Top up, tap, connect.",
+    description: "Instant eSIM data plans by destination. Pick a plan, tap, connect.",
     images: ["/images/brand/og-card.png"],
   },
 };

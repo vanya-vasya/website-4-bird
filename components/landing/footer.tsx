@@ -10,7 +10,7 @@ const Footer = () => (
         <div className="max-w-xs">
           <Logo />
           <p className="mt-4 text-sm leading-relaxed text-ink-soft/70">
-            Travel data that just works — top up, tap, and you&apos;re online in
+            Travel data that just works — pick a plan, tap, and you&apos;re online in
             minutes.
           </p>
           <address className="mt-4 not-italic font-mono text-xs leading-relaxed text-ink-soft/70">

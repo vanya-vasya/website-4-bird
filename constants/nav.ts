@@ -32,7 +32,6 @@ export const footerNav: { title: string; links: NavLink[] }[] = [
     links: [
       { label: "Log in", href: "/sign-in" },
       { label: "Dashboard", href: "/dashboard" },
-      { label: "Wallet", href: "/dashboard/wallet" },
       { label: "Activities", href: "/activities" },
     ],
   },

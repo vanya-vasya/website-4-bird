@@ -15,7 +15,7 @@ const values = [
   },
   {
     title: "Fairness",
-    body: "Local-style rates instead of airport markups, and a balance that respects what you've already paid for.",
+    body: "Local-style rates instead of airport markups, and a simple one-time payment for exactly the plan you choose.",
   },
   {
     title: "Reliability",
@@ -58,8 +58,8 @@ const StoryPage = () => (
             in the past.
           </p>
           <p>
-            So we built something simpler. A prepaid balance you top up once.
-            Plans by destination, priced in plain EUR. A QR code that arrives
+            So we built something simpler. Pick a plan and pay for it
+            directly at checkout. Plans by destination, priced in plain EUR. A QR code that arrives
             the instant you pay, ready to scan before you&apos;ve even left for
             the airport.
           </p>

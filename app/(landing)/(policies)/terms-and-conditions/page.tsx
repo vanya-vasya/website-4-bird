@@ -4,37 +4,36 @@ import { LegalPage, type LegalSection } from "@/components/landing/legal-page";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "The terms that govern your use of FastBird's eSIM data plans, prepaid EUR balance, refunds, and website.",
+    "The terms that govern your use of FastBird's eSIM data plans, direct payment at checkout, refunds, and website.",
 };
 
 const sections: LegalSection[] = [
   {
     heading: "Agreement",
     body: [
-      "These Terms & Conditions form a binding agreement between you and FastBird. By creating a FastBird account, topping up your balance, or buying a plan, you confirm that you have read, understood, and agree to these terms. If you do not agree, please do not use the service.",
+      "These Terms & Conditions form a binding agreement between you and FastBird. By creating a FastBird account or buying a plan, you confirm that you have read, understood, and agree to these terms. If you do not agree, please do not use the service.",
       "You must be old enough to enter into a binding contract in your country of residence to use FastBird.",
     ],
   },
   {
     heading: "The service",
     body: [
-      "FastBird sells prepaid eSIM data plans by destination. Plans provide mobile data only and do not include calls or SMS on your existing phone number.",
+      "FastBird sells eSIM data plans by destination. Plans provide mobile data only and do not include calls or SMS on your existing phone number.",
       "Coverage, connection speeds, supported networks, and availability depend on the local mobile operators at each destination and may change without notice. Your device must be eSIM-capable and carrier-unlocked to use our plans.",
     ],
   },
   {
-    heading: "Balance and payment",
+    heading: "Ordering and payment",
     body: [
-      "Your balance is prepaid in EUR. You top it up using a supported payment method and then spend it on eSIM data plans. The price in EUR and any conditions are shown before you confirm a purchase.",
+      "You choose a destination and an eSIM plan, and pay for that plan directly at checkout with a one-time payment. FastBird does not hold a stored balance, wallet, or prepaid credit on your account. The price in EUR, including any promo code discount, and the plan conditions are shown before you confirm your purchase.",
       "Payments are handled by our third-party payment providers. FastBird does not store your full card details. You are responsible for ensuring you have authority to use the chosen payment method.",
       "You are responsible for keeping your account credentials secure and for all activity that takes place under your account.",
     ],
   },
   {
-    heading: "Refunds, your balance, and the eSIM return window",
+    heading: "Refunds and the eSIM return window",
     body: [
-      "Refunds of money are always issued to the original payment method used to top up your EUR balance — never to a different card, account, or person.",
-      "Because the service is prepaid, any refund resets your EUR balance to zero: when a refund is approved, all remaining balance on your account is voided and cannot be used, transferred, or reinstated.",
+      "Where a refund is approved, it covers the payment for the specific order concerned and is always issued to the original payment method used for that order — never to a different card, account, or person.",
       "If you have a problem with an eSIM, you may request a return or refund within 4 hours of the eSIM being delivered to your account; after that window the eSIM is treated as accepted and is no longer refundable. All refund and return requests must be sent by email to support@myfastbird.com. Full details are in our Refund & Return Policy.",
     ],
   },
@@ -77,8 +76,8 @@ const sections: LegalSection[] = [
 const TermsPage = () => (
   <LegalPage
     title="Terms & Conditions"
-    intro="The straightforward terms for using FastBird — including how Balance, refunds, and the 4-hour eSIM return window work. Plain language, no traps."
-    lastUpdated="September 2026"
+    intro="The straightforward terms for using FastBird — including how payment at checkout, refunds, and the 4-hour eSIM return window work. Plain language, no traps."
+    lastUpdated="December 2026"
     sections={sections}
   />
 );

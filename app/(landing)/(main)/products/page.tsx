@@ -5,7 +5,7 @@ import { ProductsCatalog } from "@/components/landing/products-catalog";
 export const metadata: Metadata = {
   title: "eSIM destinations",
   description:
-    "Browse instant eSIM data plans for 100+ destinations. Find your country, pick a plan, and pay from your prepaid balance.",
+    "Browse instant eSIM data plans for 100+ destinations. Find your country, pick a plan, and pay for it directly at checkout.",
 };
 
 const ProductsPage = () => (

@@ -187,7 +187,7 @@ const Receipt = ({
           </View>
           <View style={styles.infoBlock}>
             <Text style={styles.label}>Payment method</Text>
-<Text style={styles.value}>Paid from FastBird balance</Text>
+<Text style={styles.value}>Paid at checkout</Text>
           </View>
         </View>
 

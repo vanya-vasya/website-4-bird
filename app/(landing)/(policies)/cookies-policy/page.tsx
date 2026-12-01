@@ -17,7 +17,7 @@ const sections: LegalSection[] = [
   {
     heading: "How we use them",
     body: [
-      "Essential cookies keep you signed in, keep your session secure, and make the top-up and checkout flow work. Without them the site cannot function properly.",
+      "Essential cookies keep you signed in, keep your session secure, and make the checkout flow work. Without them the site cannot function properly.",
       "Functional cookies remember preferences such as your chosen currency or region.",
       "Analytics cookies help us understand how the site is used so we can improve it. Where required by law, these are only set with your consent.",
     ],
@@ -25,8 +25,8 @@ const sections: LegalSection[] = [
   {
     heading: "Cookies, purchases, and refunds",
     body: [
-      "Essential cookies help secure the payment and top-up process and let us link your session to the correct order. This is important for support and for handling any refund request accurately.",
-      "Cookies themselves do not store your card details or process refunds. Refund decisions and payments are handled through your account and our payment providers, not through cookies. Refunds are always returned to the original payment method used for the top-up, and, because our service is prepaid, an approved refund resets your EUR balance to zero. eSIM problems must be reported within 4 hours of delivery by emailing support@myfastbird.com — see our Refund & Return Policy for full details.",
+      "Essential cookies help secure the payment process and let us link your session to the correct order. This is important for support and for handling any refund request accurately.",
+      "Cookies themselves do not store your card details or process refunds. Refund decisions and payments are handled through your account and our payment providers, not through cookies. Refunds are always returned to the original payment method used to pay for the relevant order. eSIM problems must be reported within 4 hours of delivery by emailing support@myfastbird.com — see our Refund & Return Policy for full details.",
     ],
   },
   {
@@ -38,7 +38,7 @@ const sections: LegalSection[] = [
   {
     heading: "Managing cookies",
     body: [
-      "You can control or delete cookies through your browser settings, and where we ask for consent you can change your choice at any time. Blocking essential cookies may stop parts of the site — including top-ups and checkout — from working.",
+      "You can control or delete cookies through your browser settings, and where we ask for consent you can change your choice at any time. Blocking essential cookies may stop parts of the site — including checkout — from working.",
     ],
   },
   {
@@ -53,7 +53,7 @@ const CookiesPage = () => (
   <LegalPage
     title="Cookie Policy"
     intro="A clear note on the cookies we use, how they support your purchases and refunds, and the control you have over them."
-    lastUpdated="September 2026"
+    lastUpdated="December 2026"
     sections={sections}
   />
 );

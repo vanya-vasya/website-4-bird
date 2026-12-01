@@ -52,7 +52,7 @@ const steps = [
   {
     n: "01",
     title: "Pay for your plan directly",
-    body: "Choose your data and pay by card or wallet in one step — no balance, no wallet.",
+    body: "Choose your data and pay by card or wallet in one step at checkout.",
     img: "/images/spots/step-topup.webp",
   },
   {
@@ -286,8 +286,8 @@ const HomePage = () => (
           Your next trip is one tap from connected.
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-lg text-on-dark/75">
-          Set up your wallet, pick a destination, and travel knowing your data is
-          already sorted.
+          Pick a destination, choose your plan, pay at checkout, and travel knowing
+          your data is already sorted.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-4">
           <Button href="/products" variant="accent" size="lg">

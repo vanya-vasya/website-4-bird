@@ -4,29 +4,29 @@ import { LegalPage, type LegalSection } from "@/components/landing/legal-page";
 export const metadata: Metadata = {
   title: "Refund & Return Policy",
   description:
-    "When FastBird offers refunds on top-ups and eSIM data plans, how refunds affect your EUR balance, the 4-hour eSIM return window, and how to request a refund by email.",
+    "When FastBird offers refunds on eSIM orders, how refunds are returned to your original payment method, the 4-hour eSIM return window, and how to request a refund by email.",
 };
 
 const sections: LegalSection[] = [
   {
     heading: "Our approach",
     body: [
-      "FastBird runs on a prepaid EUR balance: you top up your balance with a payment method, and then spend that balance on eSIM data plans. Because eSIM plans are digital goods that are delivered and can be activated almost instantly, this policy explains exactly when money can be returned, what happens to your balance when it is, and the time limits that apply.",
+      "You buy each FastBird eSIM plan directly: you choose a plan and pay for it at checkout with a one-time payment. Because eSIM plans are digital goods that are delivered and can be activated almost instantly, this policy explains exactly when the payment for an order can be refunded and the time limits that apply.",
       "We aim to be fair and clear. If something goes wrong on our side, we will always try to fix it first, and where a refund is due we will process it as described below.",
     ],
   },
   {
     heading: "Refunds to your original payment method",
     body: [
-      "Money is always refunded to the same account and payment method that was used to top up your EUR balance. We cannot send a refund to a different card, bank account, wallet, or person than the one used for the original top-up.",
+      "A refund always relates to the payment for a specific order and is returned to the original payment method used to pay for that order. We cannot send a refund to a different card, bank account, wallet, or person than the one used for the original payment.",
       "Once approved, refunds are returned through our payment provider. The time it takes for the money to appear depends on your bank or card issuer and is outside FastBird's control (typically a few business days).",
     ],
   },
   {
-    heading: "What happens to your balance when you are refunded",
+    heading: "How refunds are calculated",
     body: [
-      "Because the service is built on a prepaid EUR balance, any refund of money resets your EUR balance to zero. When a refund is approved, all remaining balance on your account is voided at the same time — it cannot be used, transferred, sold, or reinstated afterwards.",
-      "In other words: a refund returns funds to your original payment method, and in exchange your balance is cleared to zero. You cannot keep your balance and also receive the money back for it.",
+      "Refunds are made per order. If an order is approved for a refund, the amount actually paid for that order (after any promo code discount) is returned in full to the original payment method. Other orders on your account are not affected.",
+      "If an order contained several eSIMs, we will tell you which of them the refund covers, based on the issue you reported.",
     ],
   },
   {
@@ -41,7 +41,7 @@ const sections: LegalSection[] = [
     body: [
       "A plan or eSIM that failed to deliver, install, or activate due to a technical issue on our side, reported within the 4-hour window.",
       "A duplicate purchase made in error that has not yet been used or activated.",
-      "A top-up that was charged incorrectly or more than once.",
+      "An order that was charged incorrectly or more than once.",
     ],
   },
   {
@@ -58,7 +58,7 @@ const sections: LegalSection[] = [
     body: [
       "All refund and return requests must be sent by email to support@myfastbird.com. Requests made through other channels may not be processed.",
       "Please include the email address on your FastBird account, the order or transaction reference, the destination and plan, and a short description of the problem (screenshots help). For eSIM issues, remember the request must be sent within 4 hours of delivery.",
-      "We will review your request, respond promptly, and — where a refund is approved — return the funds to your original payment method and reset your EUR balance to zero as described above.",
+      "We will review your request, respond promptly, and — where a refund is approved — return the payment for the relevant order to the original payment method used for that order, as described above.",
     ],
   },
 ];
@@ -66,8 +66,8 @@ const sections: LegalSection[] = [
 const RefundPolicyPage = () => (
   <LegalPage
     title="Refund & Return Policy"
-    intro="Fair and clear. Here's when money is refunded, what happens to your balance, the 4-hour eSIM return window, and how to ask."
-    lastUpdated="September 2026"
+    intro="Fair and clear. Here's when an order is refunded, how the money is returned, the 4-hour eSIM return window, and how to ask."
+    lastUpdated="December 2026"
     sections={sections}
   />
 );

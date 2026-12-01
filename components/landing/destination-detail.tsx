@@ -132,8 +132,8 @@ export const DestinationDetail = ({
           Choose your plan
         </h2>
         <p className="mt-2 text-[15px] text-ink-soft">
-          Pick the data and validity that match your trip. Pay with your prepaid
-          EUR balance.
+          Pick the data and validity that match your trip. Pay for your plan
+          directly at checkout.
         </p>
 
         <div
